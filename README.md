@@ -18,5 +18,6 @@ F-Droid catalogue.
 Repository signing key fingerprint (SHA-256):
 `08681E3122C581E5BDF2518BBC554CEE8E6F63D2ACEAF18100689918021D5A67`
 
-If you installed a Coincards test APK from GitHub before, F-Droid installs over it.
+If you already installed the 0.1.0 test APK from GitHub, F-Droid shows Coincards as installed
+(same version and signature) and offers the next test build as an update.
 Report problems with a screenshot to the Coincards team.
